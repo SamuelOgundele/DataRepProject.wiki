@@ -70,7 +70,7 @@ MONGO_URI=mongodb+srv://<username>:<password>@cluster.mongodb.net/todolist?retry
 ## Usage Instructions**
 Create a user guide for the application.
 
-```markdown
+```bash
 # User Guide
 
 ## Adding a Task
@@ -104,7 +104,7 @@ Create a user guide for the application.
 
 Page 4: API Documentation
 Create a technical API documentation page.
-# API Documentation
+## API Documentation
 
 ## Base URL
 `http://localhost:4000`
