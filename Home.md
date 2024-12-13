@@ -52,17 +52,16 @@ Add your MongoDB URI to the backend/.env file:
 MONGO_URI=mongodb+srv://<username>:<password>@cluster.mongodb.net/todolist?retryWrites=true&w=majority
 
 ## Start the Servers:
-5.
+5. **Running mongoDB & App**:
    ```bash
    - Backend:
    cd backend
    npm run dev
 
--Frontend:
-****
+   -Frontend:
    ```bash
-cd frontend
-npm start
+   cd frontend
+   npm start
 
 6. Open your browser at http://localhost:3000 to use the app.
 
