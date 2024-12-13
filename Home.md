@@ -37,8 +37,8 @@ Ensure the following software is installed on your system:
 ## Install Backend Dependencies:
 2. **Creating Backend**:
    ```bash
-cd backend
-npm install
+   cd backend
+   npm install
 
 ##3.Install Frontend Dependencies:
    ```bash
