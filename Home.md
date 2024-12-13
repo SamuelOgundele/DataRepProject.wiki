@@ -102,7 +102,8 @@ Create a user guide for the application.
 ## Marking a Task as Completed
 - A completed task can be visually distinguished or updated in the future version.
 
-Page 4: API Documentation
+## API Documentation
+```bash
 Create a technical API documentation page.
 ## API Documentation
 
