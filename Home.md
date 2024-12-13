@@ -40,10 +40,11 @@ Ensure the following software is installed on your system:
    cd backend
    npm install
 
-##3.Install Frontend Dependencies:
+## Install Frontend Dependencies:
+2. **Creating Frontend**:
    ```bash
-cd ..
-npm install
+   cd ..
+   npm install
 
 4.Setup MongoDB:
 Create a free MongoDB cluster on [MongoDB Atlas](https://www.mongodb.com/atlas/database).
