@@ -67,7 +67,7 @@ MONGO_URI=mongodb+srv://<username>:<password>@cluster.mongodb.net/todolist?retry
 
 ---
 
-#### **Page 3: Usage Instructions**
+## Usage Instructions**
 Create a user guide for the application.
 
 ```markdown
