@@ -35,7 +35,6 @@ Ensure the following software is installed on your system:
    cd your-repository
 
 2.Install Backend Dependencies:
-**Clone the Repository**:
    ```bash
 cd backend
 npm install
