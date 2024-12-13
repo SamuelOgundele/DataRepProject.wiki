@@ -132,10 +132,10 @@ Create a technical API documentation page.
   ]
 ## Features:
 
-- Fetch Task by ID
-Endpoint: /tasks/:id
-Method: GET
-Response:
+## Fetch Task by ID
+## Endpoint: /tasks/:id
+## Method: GET
+## Response:
 {
     "_id": "task_id",
     "title": "Task Title",
@@ -145,10 +145,10 @@ Response:
     "completed": false
 }
 
-- Add Task
-Endpoint: /tasks
-Method: POST
-Body:
+## Add Task
+## Endpoint: /tasks
+## Method: POST
+## Body:
 {
     "title": "New Task",
     "description": "Task details",
@@ -156,20 +156,20 @@ Body:
     "dueDate": "2024-12-20"
 }
 
-- Update Task
-Endpoint: /tasks/:id
-Method: PUT
-Body:
+## Update Task
+## Endpoint: /tasks/:id
+## Method: PUT
+##Body:
 {
     "title": "Updated Task Title",
     "description": "Updated details",
     "priority": "High"
 }
 
--  Delete Task
-Endpoint: /tasks/:id
-Method: DELETE
-Response:
+##  Delete Task
+## Endpoint: /tasks/:id
+## Method: DELETE
+## Response:
 {
     "message": "Task deleted successfully"
 }
