@@ -40,7 +40,7 @@ cd backend
 npm install
 
 3.Install Frontend Dependencies:
-****
+****:
    ```bash
 cd ..
 npm install
