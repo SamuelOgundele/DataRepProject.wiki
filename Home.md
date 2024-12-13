@@ -46,8 +46,8 @@ Ensure the following software is installed on your system:
    cd ..
    npm install
 
-4.Setup MongoDB:
-Create a free MongoDB cluster on [MongoDB Atlas](https://www.mongodb.com/atlas/database).
+## Setup MongoDB:
+4. Create a free MongoDB cluster on [MongoDB Atlas](https://www.mongodb.com/atlas/database).
 Add your MongoDB URI to the backend/.env file:
 MONGO_URI=mongodb+srv://<username>:<password>@cluster.mongodb.net/todolist?retryWrites=true&w=majority
 
