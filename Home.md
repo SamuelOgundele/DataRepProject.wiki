@@ -34,7 +34,8 @@ Ensure the following software is installed on your system:
    git clone https://github.com/yourusername/your-repository.git
    cd your-repository
 
-## 2.Install Backend Dependencies:
+## Install Backend Dependencies:
+2. **Creating Backend**:
    ```bash
 cd backend
 npm install
