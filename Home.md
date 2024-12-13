@@ -51,12 +51,12 @@ Ensure the following software is installed on your system:
 Add your MongoDB URI to the backend/.env file:
 MONGO_URI=mongodb+srv://<username>:<password>@cluster.mongodb.net/todolist?retryWrites=true&w=majority
 
-5.Start the Servers:
-****
+## Start the Servers:
+5.
    ```bash
-- Backend:
-cd backend
-npm run dev
+   - Backend:
+   cd backend
+   npm run dev
 
 -Frontend:
 ****
