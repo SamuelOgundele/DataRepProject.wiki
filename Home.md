@@ -48,4 +48,131 @@ Add your MongoDB URI to the backend/.env file:
 MONGO_URI=mongodb+srv://<username>:<password>@cluster.mongodb.net/todolist?retryWrites=true&w=majority
 
 5.Start the Servers:
-Backend:
+- Backend:
+cd backend
+npm run dev
+
+-Frontend:
+cd frontend
+npm start
+
+6. Open your browser at http://localhost:3000 to use the app.
+
+
+---
+
+#### **Page 3: Usage Instructions**
+Create a user guide for the application.
+
+```markdown
+# User Guide
+
+## Adding a Task
+1. Click the "Add Task" button on the navbar.
+2. Fill in the title, description, due date, and priority.
+3. Click "Add Task" to save the task.
+
+---
+
+## Editing a Task
+1. On the Task List page, click the "Edit" button next to a task.
+2. Update the task details in the form.
+3. Click "Update Task" to save changes.
+
+---
+
+## Deleting a Task
+1. On the Task List page, click the "Delete" button next to a task.
+2. Confirm the deletion if prompted.
+
+---
+
+## Searching and Filtering Tasks
+1. Use the search bar to find tasks by title.
+2. Filter tasks by priority using the dropdown menu.
+
+---
+
+## Marking a Task as Completed
+- A completed task can be visually distinguished or updated in the future version.
+
+Page 4: API Documentation
+Create a technical API documentation page.
+# API Documentation
+
+## Base URL
+`http://localhost:4000`
+
+---
+
+## Routes
+
+### 1. Fetch All Tasks
+- **Endpoint**: `/tasks`
+- **Method**: `GET`
+- **Response**:
+  ```json
+  [
+      {
+          "_id": "task_id",
+          "title": "Task Title",
+          "description": "Task Description",
+          "priority": "High",
+          "dueDate": "2024-12-12",
+          "completed": false
+      }
+  ]
+Features:
+
+- Fetch Task by ID
+Endpoint: /tasks/:id
+Method: GET
+Response:
+{
+    "_id": "task_id",
+    "title": "Task Title",
+    "description": "Task Description",
+    "priority": "Medium",
+    "dueDate": "2024-12-15",
+    "completed": false
+}
+
+- Add Task
+Endpoint: /tasks
+Method: POST
+Body:
+{
+    "title": "New Task",
+    "description": "Task details",
+    "priority": "Low",
+    "dueDate": "2024-12-20"
+}
+
+- Update Task
+Endpoint: /tasks/:id
+Method: PUT
+Body:
+{
+    "title": "Updated Task Title",
+    "description": "Updated details",
+    "priority": "High"
+}
+
+-  Delete Task
+Endpoint: /tasks/:id
+Method: DELETE
+Response:
+{
+    "message": "Task deleted successfully"
+}
+
+
+---
+
+### **4. Save and Publish**
+After creating the pages, click **"Save Page"** to publish the documentation.
+
+---
+
+Let me know if you need help setting this up or have additional sections to include! 😊
+
