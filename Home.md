@@ -59,7 +59,6 @@ MONGO_URI=mongodb+srv://<username>:<password>@cluster.mongodb.net/todolist?retry
    npm run dev
 
    -Frontend:
-   ```bash
    cd frontend
    npm start
 
