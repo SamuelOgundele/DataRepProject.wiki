@@ -34,14 +34,12 @@ Ensure the following software is installed on your system:
    git clone https://github.com/yourusername/your-repository.git
    cd your-repository
 
-2.Install Backend Dependencies:
-**Install npm**:
+##2.Install Backend Dependencies:
    ```bash
 cd backend
 npm install
 
-3.Install Frontend Dependencies:
-****:
+##3.Install Frontend Dependencies:
    ```bash
 cd ..
 npm install
