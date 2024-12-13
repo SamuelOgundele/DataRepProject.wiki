@@ -35,10 +35,14 @@ Ensure the following software is installed on your system:
    cd your-repository
 
 2.Install Backend Dependencies:
+**Clone the Repository**:
+   ```bash
 cd backend
 npm install
 
 3.Install Frontend Dependencies:
+****
+   ```bash
 cd ..
 npm install
 
@@ -48,11 +52,15 @@ Add your MongoDB URI to the backend/.env file:
 MONGO_URI=mongodb+srv://<username>:<password>@cluster.mongodb.net/todolist?retryWrites=true&w=majority
 
 5.Start the Servers:
+****
+   ```bash
 - Backend:
 cd backend
 npm run dev
 
 -Frontend:
+****
+   ```bash
 cd frontend
 npm start
 
